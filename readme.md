@@ -42,3 +42,10 @@ This project analyzes hotel booking data using Microsoft Excel. The dataset was 
 ## 🎯 Conclusion
 
 The project demonstrates Excel skills including data cleaning, pivot table creation, dashboard development, and business data analysis. The dashboard helps stakeholders understand booking behavior and cancellation trends for better decision-making.
+
+## Connect with me
+
+LinkedIn: https://www.linkedin.com/in/masulaasrafathima
+Email:asrafathima1133@gmail.com 
+GitHub:https://github.com/codebyasra/hotel-booking-cancellations
+Drive link : https://docs.google.com/spreadsheets/d/1ukbnwKjC1tnroTsWNPzvbt-NPjPEjKP2/edit?usp=drive_link&ouid=113973690581855520955&rtpof=true&sd=true
